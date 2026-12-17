@@ -4,7 +4,7 @@ class LibraryItem {
     String title;
     static int count = 0;
 
-    // Full constructor
+    
     LibraryItem(int id, String title, int year) {
         this.id = id;
         this.title = title;
@@ -12,12 +12,12 @@ class LibraryItem {
         count++;
     }
 
-    // Placeholder constructor
+    
     LibraryItem() {
         this(0, "Unknown", 0);
     }
 
-    // Copy constructor
+    
     LibraryItem(LibraryItem l) {
         this(l.id, l.title, l.year);
     }
@@ -120,7 +120,7 @@ public class Inheritance10 {
             System.out.println("----------------");
         }
 
-        // Corrected count statement
+        
         System.out.println("Total Items Created: " + LibraryItem.count);
     }
 }
