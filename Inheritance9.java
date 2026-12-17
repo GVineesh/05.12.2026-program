@@ -23,7 +23,7 @@ class EmailNotification extends Notification {
         attachment = a;
     }
 
-    // Copy constructor
+    
     EmailNotification(EmailNotification e) {
         this(e.recipient, e.message, e.subject, e.attachment);
     }
@@ -46,7 +46,7 @@ class SMSNotification extends Notification {
         limit = l;
     }
 
-    // Copy constructor
+    
     SMSNotification(SMSNotification s) {
         this(s.recipient, s.message, s.phone, s.limit);
     }
@@ -75,7 +75,7 @@ class PushNotification extends Notification {
         priority = p;
     }
 
-    // Copy constructor
+    
     PushNotification(PushNotification p) {
         this(p.recipient, p.message, p.deviceId, p.priority);
     }
@@ -106,7 +106,7 @@ public class Inheritance9 {
             "DEV123", "High"
         );
 
-        // Sending through all three channels
+        
         e.send();
         System.out.println();
 
@@ -116,7 +116,7 @@ public class Inheritance9 {
         p.send();
         System.out.println();
 
-        // Resending as copies
+        
         EmailNotification eCopy = new EmailNotification(e);
         SMSNotification sCopy = new SMSNotification(s);
         PushNotification pCopy = new PushNotification(p);
