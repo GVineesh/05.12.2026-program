@@ -11,7 +11,7 @@ class Product {
     }
 
     double finalPrice() {
-        // Level 1: Return original price
+        
         return price;
     }
 }
@@ -29,7 +29,7 @@ class ElectronicProduct extends Product {
     }
 
     double finalPrice() {
-        // Level 2: Add 18% GST
+        
         return super.finalPrice() * 1.18;
     }
 }
@@ -53,7 +53,7 @@ class Smartphone extends ElectronicProduct {
     }
 
     double finalPrice() {
-        // Level 3: Subtract exchange discount
+        
         return super.finalPrice() - discount;
     }
 }
