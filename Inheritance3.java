@@ -3,7 +3,7 @@ class Vehicle {
     String regNo, brand;
     double rent;
 
-    // Default constructor
+    
     Vehicle() {
         System.out.println("Vehicle Constructor");
         regNo = "Not Assigned";
@@ -11,7 +11,7 @@ class Vehicle {
         rent = 0;
     }
 
-    // Parameterized constructor
+    
     Vehicle(String r, String b, double p) {
         System.out.println("Vehicle Constructor");
         regNo = r;
@@ -19,7 +19,7 @@ class Vehicle {
         rent = p;
     }
 
-    // Copy constructor
+    
     Vehicle(Vehicle v) {
         System.out.println("Vehicle Copy Constructor");
         regNo = v.regNo;
@@ -32,7 +32,7 @@ class Car extends Vehicle {
     int seats;
     boolean ac;
 
-    // Default constructor
+    
     Car() {
         super();
         System.out.println("Car Constructor");
@@ -40,7 +40,7 @@ class Car extends Vehicle {
         ac = false;
     }
 
-    // Parameterized constructor
+    
     Car(String r, String b, double p, int s, boolean a) {
         super(r, b, p);
         System.out.println("Car Constructor");
@@ -48,7 +48,7 @@ class Car extends Vehicle {
         ac = a;
     }
 
-    // Copy constructor
+    
     Car(Car c) {
         super(c);
         System.out.println("Car Copy Constructor");
@@ -56,7 +56,7 @@ class Car extends Vehicle {
         ac = c.ac;
     }
 
-    // Rent calculation
+    
     void calculateRent(int n) {
         double total = rent * n;
 
@@ -78,7 +78,7 @@ class Car extends Vehicle {
 public class Inheritance3 {
     public static void main(String[] args) {
 
-        // Fully specified car
+        
         Car c1 = new Car("TN38AB1234",
                          "Toyota", 2000, 5, true);
 
@@ -87,13 +87,13 @@ public class Inheritance3 {
 
         System.out.println("---------------");
 
-        // Placeholder car
+        
         Car c2 = new Car();
         c2.display();
 
         System.out.println("---------------");
 
-        // Copy existing car
+        
         Car c3 = new Car(c1);
         c3.display();
     }
