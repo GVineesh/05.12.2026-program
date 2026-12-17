@@ -70,7 +70,7 @@ public class Inheritance6 {
 
         System.out.println("Department: " + d.deptName);
 
-        // Manually demonstrate reverse cleanup order
+        
         d.cleanup();
     }
 }
